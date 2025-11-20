@@ -2,6 +2,8 @@
 
 A TIC-80 game where you build a startup and try to reach $10,000 MRR before running out of cash!
 
+![Game Screenshot](screenshot.png)
+
 ## 🎮 How to Play
 
 ### Installation
